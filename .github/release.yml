@@ -1,0 +1,20 @@
+changelog:
+  categories:
+    - title: 'Features'
+      labels:
+        - 'feature'
+    - title: 'Fixes'
+      labels:
+        - 'fix'
+    - title: 'Security'
+      labels:
+        - 'security'
+    - title: 'Dependencies'
+      labels:
+        - 'dependencies'
+    - title: 'Documentation'
+      labels:
+        - 'documentation'
+    - title: 'Other'
+      labels:
+        - '*'
